@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Lei Yue Mun Temple Scan",
+    "position": {
+      "lat": 22.286006,
+      "lng": 114.241630
+    },
+    "image": "https://www.kwuntong.org.hk/tc/images/c1/c1_7a.jpg",
+    "team": "Digital Technology",
+    "description": "Temple Scan for carrying out restoration works.",
+    "projectDate": "5th August 2025",
+    "modelUrl": "https://lcc-viewer.xgrids.com/pub/3efe8fd3-d894-467d-843e-653d1e53f242",
+    "streetViewUrl": "https://www.google.com/maps/@22.2859117,114.2418587,3a,75y,41.21h,89.06t/data=!3m6!1e1!3m4!1s-Y2Yd3bJj4a4!2e0!7i13312!8i6656?entry=ttu"
+  }
+]

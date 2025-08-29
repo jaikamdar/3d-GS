@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <h1>Add a New Site to the Map</h1>
+        <!-- This form will be processed by Netlify -->
+        <form name="add-site" method="POST" data-netlify="true">
+            <h2>Site Details</h2>
+            <input type="text" name="name" placeholder="Site Name" required />
+            <input type="text" name="team" placeholder="Team Name" required />
+            <textarea name="description" placeholder="Site Description" required></textarea>
+            <input type="text" name="projectDate" placeholder="Date of Project (e.g., 15th September 2025)" required />
+            <input type="url" name="image" placeholder="URL of Site Image" required />
+
+            <h2>Marker & Model URLs</h2>
+            <input type="text" name="lat" placeholder="Marker Latitude (e.g., 22.286006)" required />
+            <input type="text" name="lng" placeholder="Marker Longitude (e.g., 114.241630)" required />
+            <input type="url" name="modelUrl" placeholder="URL of 3D Gaussian Splatting Model" required />
+            
+            <h2>Google Street View</h2>
+            <input type="url" name="streetViewUrl" placeholder="Full Google Street View URL" required />
+            
+            <button type="submit">Add Site to Map</button>
+        </form>
+    </div>
+</body>
+</html>
